@@ -1,0 +1,60 @@
+TiredCompy Licence
+
+Copyright (c) 2026 The TiredCompy contributors. All rights reserved.
+
+TiredCompy is proprietary, source-available software. The source code is
+published so that you can read it and see what the program does; publishing it
+does not make it open source.
+
+1. Using TiredCompy
+
+   You may download, install and use the official TiredCompy binaries, as
+   published by the TiredCompy project, free of charge, for personal or
+   commercial use, on as many computers as you like.
+
+2. Viewing the source and building it yourself
+
+   You may view and read the source code. You may also download it and build
+   it, unmodified, for your own personal use on your own computers. You may not
+   share, publish or distribute a build you made, or the source you downloaded,
+   with anyone else.
+
+3. What you may not do without written permission
+
+   Unless the copyright holders have given you written permission, you may not:
+
+   - copy, modify, adapt or translate the software or its source code, or make
+     works based on it, except for building it for yourself as section 2
+     allows;
+   - redistribute, publish, sublicense, sell, rent or lend the software or its
+     source code, in original or modified form;
+   - publish or distribute modified versions or builds of your own.
+
+4. GitHub
+
+   GitHub's Terms of Service let GitHub users view and fork public
+   repositories on GitHub. Viewing or forking this repository on GitHub, as
+   those terms allow, does not grant you any of the rights withheld in
+   section 3.
+
+5. Third-party components
+
+   TiredCompy includes third-party components that are licensed under their
+   own terms. Those terms, and not this licence, apply to those components.
+   See THIRD_PARTY_NOTICES.md, which is distributed with the software.
+
+6. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+7. Limitation of liability
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+All rights not expressly granted in this licence are reserved.
